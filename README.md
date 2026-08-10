@@ -1,336 +1,174 @@
-# <div align="center">
-# 
-# ![Profile Banner](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=45&duration=2800&pause=2000&color=FF6B6B&center=true&vCenter=true&width=900&height=100&lines=👋+Hi+there!+I'm+Leon+Koome;Full+Stack+Developer;Problem+Solver+%26+Innovator)
-#
-# </div>
+[README.md](https://github.com/user-attachments/files/30891061/README.md)
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  BEFORE YOU PUSH THIS:                                        ║
+  ║  1. Create a repo named EXACTLY the same as your username     ║
+  ║     (e.g. github.com/leon/leon) and drop this in as README.md ║
+  ║  2. Find/Replace  YOUR-USERNAME  with your real GitHub handle ║
+  ║  3. Replace the social links at the bottom                    ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
 
+<!-- ============ ANIMATED HEADER ============ -->
 <div align="center">
 
-### 🚀 Building scalable, user-centric applications with modern technologies
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Leon&fontSize=72&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20•%20Nairobi,%20Kenya&descAlignY=58&descSize=18" />
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF6B6B?style=for-the-badge&logoColor=white)](https://leonkoome-portfolio.com)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leon-koome-3778b5414/)
-[![Email](https://img.shields.io/badge/📧_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonkoome4@gmail.com)
-[![GitHub](https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leonkoome4-rgb)
+<!-- ============ TYPING ANIMATION ============ -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=I+build+things+that+solve+real+Kenyan+problems;M-Pesa+%7C+Daraja+STK+Push+%7C+Fintech;React+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Prisma;Turning+ideas+into+shipped+products+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- ============ QUICK BADGES ============ -->
+<img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="views" />
+<img src="https://img.shields.io/badge/Open%20to-Work-A855F7?style=for-the-badge" alt="open to work" />
+<img src="https://img.shields.io/badge/Based%20in-Nairobi%20🇰🇪-EC4899?style=for-the-badge" alt="location" />
 
 </div>
 
----
+<!-- ============ ABOUT ============ -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWM/giphy.gif" width="50"> About Me
+```typescript
+const leon = {
+  role: "Full-Stack Developer",
+  location: "Nairobi, Kenya 🇰🇪",
+  trained_at: "Moringa School",
+  focus: ["Fintech", "M-Pesa / Daraja", "SaaS products"],
+  currently_building: "RentTrack — rent management SaaS",
+  learning: ["DevOps", "AWS", "Mobile (Capacitor)"],
+  ask_me_about: ["React", "Node", "M-Pesa integrations", "shipping fast"],
+  off_the_keyboard: ["Rugby 🏉 (chasing Kenya Shujaa)", "Gaming 🎮", "Hackathons"],
+};
+```
 
-I'm a passionate **Full Stack Developer** and **Junior Software Engineer** dedicated to creating elegant, production-ready solutions. I specialize in transforming complex problems into simple, beautiful applications that users love.
+<br/>
 
-- 💡 Building with **modern tech stacks** and best practices
-- 🔍 Obsessed with **clean code** and optimal performance  
-- 🚀 Shipping **production-quality** applications
-- 🤝 Passionate about **collaborative development**
-- 📚 Continuous learner exploring **emerging technologies**
-- 🎯 Delivering **high-impact solutions** on deadline
-
----
-
-## <img src="https://media.giphy.com/media/W5eoZHd94S3MP0MYpf/giphy.gif" width="50"> Tech Stack
+<!-- ============ TECH STACK ============ -->
+## 🛠️ Tech Stack
 
 <div align="center">
 
 ### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+### Frontend & Mobile
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,figma" />
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-4CAF50?style=flat-square&logo=api&logoColor=white)
+### Backend & Data
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,sqlite" />
 
-### Databases & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+### Tools & Deploy
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare,npm" />
+
+<br/>
+
+![M-Pesa](https://img.shields.io/badge/M--Pesa%20Daraja-00A651?style=for-the-badge&logo=safaricom&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 
 </div>
 
----
+<br/>
 
-## ⭐ Featured Projects
+<!-- ============ PROJECTS ============ -->
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏠 RentTrack
+Rent-management SaaS for landlords and tenants with **M-Pesa Daraja STK Push** for automated rent collection, STK query polling, and mock/sandbox/live modes.
+
+**Stack:** React · Node · Express · Prisma · PostgreSQL
+
+`M-Pesa` · `SaaS` · `Fintech`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 WhatsApp AI Creative Agency
+A WhatsApp-native AI agent that generates posters and handles orders end to end — built with the **Claude API**, Twilio, M-Pesa, and Puppeteer.
+
+**Stack:** Node · Claude API · Twilio · Puppeteer
+
+`AI` · `WhatsApp` · `Automation`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Civic Accountability Platform
+Anonymous reporting platform built with privacy first — hashed-IP rate limiting, metadata stripping, and a moderation pipeline. Mobile-wrapped with Capacitor.
+
+**Stack:** React · Prisma · Capacitor
+
+`Privacy` · `Civic Tech`
+
+</td>
+<td width="50%" valign="top">
+
+### 📜 KEMSWA Certificate System
+Automated certificate generation and verification with QR codes, custom font embedding, and email delivery — live in production on cPanel.
+
+**Stack:** Node · Canvas · SVG · SMTP
+
+`Automation` · `Production`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ============ GITHUB STATS ============ -->
+## 📊 GitHub Stats
 
 <div align="center">
 
-### 🏋️ [Fitness Tracker](https://github.com/leonkoome4-rgb/fitnesstracker)
-**Production-Quality Health Monitoring System**
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&langs_count=8" />
 
-A comprehensive fitness tracking application with real-time analytics, workout logging, nutrition monitoring, and progress visualization.
+<br/>
 
-| Feature | Tech |
-|---------|------|
-| 📊 Real-time Analytics | Python • PostgreSQL |
-| 🔐 Secure Authentication | Database Design |
-| 📈 Progress Tracking | Data Visualization |
-| 📱 Responsive Dashboard | Modern UI |
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=A855F7&fire=EC4899&currStreakLabel=38BDF8" />
 
----
+<br/>
 
-### 🎮 [Game Hub Platform](https://github.com/leonkoome4-rgb/game-hub)
-**Interactive Gaming Ecosystem**
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&bg_color=0D1117&color=38BDF8&line=A855F7&point=EC4899&area=true&hide_border=true" />
 
-Dynamic gaming platform featuring user profiles, live leaderboards, real-time statistics, and engaging game experiences.
+<br/>
 
-| Feature | Tech |
-|---------|------|
-| 👥 User Profiles | React • JavaScript |
-| 🏆 Live Leaderboards | Node.js Backend |
-| 📊 Real-time Stats | Dynamic Rendering |
-| 🎯 Game Experiences | State Management |
-
----
-
-### 📅 [Period Cycle Tracker](https://github.com/leonkoome4-rgb/periods-)
-**Comprehensive Healthcare App**
-
-Advanced menstrual health tracking with cycle prediction, fertility window estimation, and personalized wellness insights.
-
-| Feature | Tech |
-|---------|------|
-| 🔮 Smart Predictions | JavaScript Algorithms |
-| 📱 Mobile Responsive | HTML5 • CSS3 |
-| 💾 Local Storage | Data Persistence |
-| 🎨 Intuitive UI | User-Friendly Design |
-
----
-
-### 🏥 [Hospital Management System](https://github.com/leonkoome4-rgb/hospital-1-)
-**Enterprise Healthcare Solution**
-
-Complete hospital operations system with patient management, appointment scheduling, resource allocation, and role-based access control.
-
-| Feature | Tech |
-|---------|------|
-| 👨‍⚕️ Patient Management | Full-Stack JavaScript |
-| 📅 Smart Scheduling | Database Architecture |
-| 🔐 Role-Based Access | Security Implementation |
-| 📊 Resource Allocation | Performance Optimized |
-
----
-
-### 🗣️ [Akan Name Generator](https://github.com/leonkoome4-rgb/akan-name-generator)
-**Interactive Cultural Name Generator**
-
-Creative tool that generates traditional Akan names based on birth date algorithms with a beautiful, responsive interface.
-
-| Feature | Tech |
-|---------|------|
-| 🎲 Cultural Algorithms | JavaScript Logic |
-| 🎨 Responsive Design | HTML5 • CSS3 |
-| ⚡ Interactive UX | DOM Manipulation |
-| 📱 Mobile Optimized | Cross-browser Support |
-
----
-
-### 🍔 [Burger Restaurant Site](https://github.com/leonkoome4-rgb/buger-)
-**Modern Restaurant Web Experience**
-
-Full-featured restaurant website with menu browsing, ordering system, and seamless user experience.
-
-| Feature | Tech |
-|---------|------|
-| 🍽️ Dynamic Menu | JavaScript |
-| 🛒 Order System | React Components |
-| 📱 Mobile Friendly | Responsive Design |
-| ⚡ Fast Performance | Modern Frontend |
+<!-- ============ TROPHIES ============ -->
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR-USERNAME&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" />
 
 </div>
 
----
+<br/>
 
-## 📊 GitHub Stats & Analytics
+<!-- ============ SNAKE (needs the Action — see note below) ============ -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake-dark.svg" alt="snake" />
+</div>
+
+<br/>
+
+<!-- ============ CONNECT ============ -->
+## 🤝 Connect With Me
 
 <div align="center">
 
-### Profile Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=leonkoome4-rgb&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true)
-
-### Language Distribution
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leonkoome4-rgb&layout=compact&theme=radical&hide_border=true&langs_count=8)
-
-### Contribution Graph
-
-![Contribution Graph](https://github-readme-streak-stats.herokuapp.com/?user=leonkoome4-rgb&theme=radical&hide_border=true)
-
-### Project Insights
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=leonkoome4-rgb&theme=radical&hide_border=true)
+<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://YOUR-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
 
 </div>
 
----
-
-## 🎯 Core Competencies
-
-<div align="center">
-
-| Frontend Development | Backend Architecture | Software Engineering |
-|:---:|:---:|:---:|
-| ⚛️ React Mastery | 🏗️ RESTful APIs | 📝 Clean Code |
-| 📱 Responsive Design | 🗄️ Database Design | 🔀 Version Control |
-| 🎨 Modern UI/UX | 🔐 Authentication | 🧪 Testing |
-| 🔄 State Management | ⚡ Performance | 🐛 Debugging |
-| 🎭 Animation Effects | 📊 Data Processing | 🎯 Problem Solving |
-| ♿ Accessibility | 🔒 Security | 🤝 Collaboration |
-
-</div>
-
----
-
-## 💼 Professional Highlights
-
-<div align="center">
-
-### Key Achievements
-
-🎓 **Multiple Production Projects** - Shipped 5+ applications to production  
-🚀 **Performance Optimization** - Consistently 90+ Lighthouse scores  
-🔐 **Secure Systems** - Implemented authentication & authorization  
-📊 **Data Management** - Designed scalable database architectures  
-🤝 **Team Collaboration** - Git, code reviews, agile workflows  
-📚 **Continuous Learning** - Always exploring new technologies  
-
-</div>
-
----
-
-## 🌟 What I'm Looking For
-
-<div align="center">
-
-💻 Full-time Junior Software Engineer Roles  
-🤝 Collaborative Projects & Open-Source Contributions  
-📈 Mentorship & Professional Growth Opportunities  
-🚀 Challenging Technical Problems  
-🌍 Remote & On-site Opportunities  
-
-</div>
-
----
-
-## 📈 Recent Projects Overview
-
-```
-leonkoome4-rgb/
-├── 🏋️  fitnesstracker           [Python, PostgreSQL]
-├── 🎮  game-hub                  [React, JavaScript, Node.js]
-├── 📅  periods-                  [HTML5, CSS3, JavaScript]
-├── 🏥  hospital-1-               [Full-Stack JavaScript]
-├── 🗣️  akan-name-generator      [HTML5, CSS3, JavaScript]
-├── 🍔  buger-                    [JavaScript, React]
-├── 🔒  insuarance-               [TypeScript]
-├── 📋  leon                       [TypeScript, Portfolio]
-└── ... and more!
-```
-
----
-
-## 🔗 Quick Navigation
-
-<div align="center">
-
-| Resource | Link |
-|----------|------|
-| 🌐 **Portfolio** | [leonkoome-portfolio.com](https://leonkoome-portfolio.com) |
-| 💼 **LinkedIn** | [Leon Koome](https://www.linkedin.com/in/leon-koome-3778b5414/) |
-| 📧 **Email** | [leonkoome4@gmail.com](mailto:leonkoome4@gmail.com) |
-| 👨‍💻 **GitHub Profile** | [@leonkoome4-rgb](https://github.com/leonkoome4-rgb) |
-
-</div>
-
----
-
-## 💡 Philosophy & Approach
-
-> **"Elegant Solutions to Complex Problems"**
-
-I believe in:
-- ✨ **Clean Architecture** - Maintainable, scalable code  
-- 🎯 **User-Centric Design** - Beautiful interfaces that work  
-- 🔍 **Attention to Detail** - Quality over quantity  
-- 🚀 **Performance First** - Fast, efficient applications  
-- 🤝 **Collaborative Spirit** - Growing together with teams  
-
----
-
-## 📫 Let's Connect!
-
-I'm enthusiastic about connecting with fellow developers, potential collaborators, and opportunities to contribute to meaningful projects.
-
-**Feel free to reach out!** I typically respond within 24-48 hours.
-
-<div align="center">
-
-### Get In Touch
-
-[![Email](https://img.shields.io/badge/-📧_Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonkoome4@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-💼_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leon-koome-3778b5414/)
-[![Portfolio](https://img.shields.io/badge/-🌐_Visit_Portfolio-FF6B6B?style=for-the-badge&logo=web&logoColor=white)](https://leonkoome-portfolio.com)
-
-</div>
-
----
-
-## 🎨 Profile Highlights
-
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────────────┐
-│                                                         │
-│  💻 Full Stack Developer                               │
-│  🚀 JavaScript • Python • TypeScript Specialist        │
-│  ⚛️  React & Next.js Expert                             │
-│  📊 Database Design & Architecture                     │
-│  🎨 Modern UI/UX Implementation                        │
-│  🔐 Authentication & Security                         │
-│  ⚡ Performance Optimization                           │
-│  📱 Responsive Design Master                          │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
-```
-
-</div>
-
----
-
-<div align="center">
-
-### ⭐ If you like what you see, feel free to star some projects!
-
-<img src="https://media.giphy.com/media/dxn6blHolWtusIGyMS/giphy.gif" width="100">
-
-**Turning ideas into elegant solutions** 🚀
-
-*Last Updated: 2026* | *Always Learning & Growing* 📚
-
-</div>
-
----
-
-<div align="center">
-
-![Visitors](https://visitor-badge.glitch.me/badge?page_id=leonkoome4-rgb.leonkoome4-rgb)
-
-Made with ❤️ by Leon Koome
-
-</div>
+<!-- ============ FOOTER ============ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=22&fontColor=fff&animation=twinkling&fontAlignY=65" />
