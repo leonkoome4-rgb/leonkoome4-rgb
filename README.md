@@ -1,169 +1,59 @@
-<!--
-  ════════════════════════════════════════════════════════════════
-  READY TO USE — your username is already in place.
-  Just: create a repo named  leonkoome4-rgb  and paste this
-  in as README.md. (Optional: update the 3 social links at the end.)
-  ════════════════════════════════════════════════════════════════
--->
+## Hi, I'm Leon
 
-<!-- ============ HEADER ============ -->
-<div align="center">
+**AI & Software Engineer in Nairobi.** I build AI tools and full-stack products for problems I can actually point at,
+usually ones involving M-Pesa, bad documentation, or both.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Leon%20Koome&fontSize=68&fontColor=fff&animation=fadeIn&fontAlignY=35" />
+Software Engineering graduate of Moringa School, now doing their AI Engineering track.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=720&lines=I+build+things+that+solve+real+Kenyan+problems;Full-Stack+Developer+from+Nairobi;M-Pesa+%7C+Fintech+%7C+SaaS;Let%27s+ship+fast!" />
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-leon--virid.vercel.app-0F766E?style=flat-square)](https://leon-virid.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leon%20Koome-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/leon-koome-3778b5414)
+![Nairobi](https://img.shields.io/badge/Based%20in-Nairobi,%20Kenya-1C1917?style=flat-square)
+![Open to work](https://img.shields.io/badge/Open%20to-AI%20%26%20software%20roles-0F766E?style=flat-square)
 
-<br/>
+---
 
-<img src="https://komarev.com/ghpvc/?username=leonkoome4-rgb&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/badge/Open%20to-Work-A855F7?style=for-the-badge" alt="open to work" />
-<img src="https://img.shields.io/badge/Based%20in-Nairobi%20🇰🇪-EC4899?style=for-the-badge" alt="location" />
+### Right now
 
-</div>
+- **Building [Shipdaily](https://github.com/leonkoome4-rgb/shipdaily)**: a bot that finds real problems developers post online, builds a fix, and films the demo. It shipped its first tool today.
+- **Learning** Docker, RAG and running models locally with Ollama, because "it works on my machine" isn't a deployment strategy.
+- **Off-screen:** playing rugby and chasing a Kenya Sevens (Shujaa) spot. Also a hackathon winner, which I mention only once, here.
 
-<br/>
+---
 
-<!-- ============ ABOUT ============ -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> whoami
+### AI projects
 
-```ts
-const leon = {
-  role:        "Full-Stack Developer",
-  location:    "Nairobi, Kenya 🇰🇪",
-  trained_at:  "Moringa School",
-  focus:       ["Fintech", "M-Pesa / Daraja", "SaaS products"],
-  building:    "RentTrack — rent management SaaS",
-  learning:    ["DevOps", "AWS", "Mobile (Capacitor)"],
-  ask_me:      ["React", "Node", "M-Pesa integrations", "shipping fast"],
-  off_screen:  ["Rugby 🏉 (chasing Kenya Shujaa)", "Gaming 🎮", "Hackathons"],
-};
-```
+| Project | What it does | Built with |
+|---|---|---|
+| **[Shipdaily](https://github.com/leonkoome4-rgb/shipdaily)** | Searches Stack Overflow, GitHub, Hacker News and DEV.to for problems Kenyan devs keep hitting. Claude scores them, builds a one-page fix, and checks it against strict design rules (no gradients, no "seamless", no AI look). It sends me the result on Telegram for approval, then records a 1080×1920 demo video. First build: a Daraja STK callback decoder. | Python · Claude API · Playwright · FFmpeg |
+| **AI Forex Trading System** | A Python ↔ MT4 bridge in MQL4, Claude reviewing every trade, a news blackout and hard risk limits. Plus a walk-forward backtesting lab with "was it just luck?" tests. Honest result: over 5 years of data, my strategies didn't beat the market. The lab caught it before my money did, which is the point of a lab. | Python · MQL4 · Claude API · pandas |
+| **Transformer X-ray** *(in progress)* | Look inside a transformer: tokens, attention heads and embeddings, visualised in the browser. | FastAPI · Docker Compose |
+| **WhatsApp AI Agency** | A WhatsApp-native agent that designs posters and takes orders end to end, with M-Pesa payments. | Node · Claude API · Twilio · Puppeteer |
 
-<br/>
+### Full-stack projects
 
-<!-- ============ TECH STACK ============ -->
-## 🛠️ Tech Stack
+| Project | What it does | Built with |
+|---|---|---|
+| **RentTrack** | Rent-management SaaS that collects rent through M-Pesa Daraja STK Push, with status polling and mock / sandbox / live modes. | React · Node · Express · Prisma · PostgreSQL |
+| **Super Metro Sacco systems** | An HRIS with facial-verification attendance, fleet compliance monitoring and a payroll console. | Full-stack JS |
+| **Civic Accountability Platform** | Anonymous reporting that stays anonymous: hashed-IP rate limiting, metadata stripping and a moderation pipeline. Wrapped for mobile. | React · Prisma · Capacitor |
 
-<div align="center">
+---
 
-**Languages**  
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
+### Tools I reach for
 
-**Frontend & Mobile**  
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,figma" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,express,fastapi,postgres,prisma,docker,tailwind,git,vercel&perline=13" />
 
-**Backend & Data**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,sqlite" />
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![M-Pesa Daraja](https://img.shields.io/badge/M--Pesa%20Daraja-00A651?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-1C1917?style=flat-square&logo=ollama&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-**Tools & Deploy**  
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare,npm" />
+---
 
-<br/>
+### How I work
 
-![M-Pesa](https://img.shields.io/badge/M--Pesa%20Daraja-00A651?style=for-the-badge&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+- **Ship the small thing today.** The big version can come later.
+- **If the backtest says no, the answer is no.**
+- **Reading the Daraja docs counts as cardio.**
 
-</div>
-
-<br/>
-
-<!-- ============ PROJECTS ============ -->
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏠 RentTrack
-Rent-management SaaS with **M-Pesa Daraja STK Push** for automated rent collection — STK query polling, plus mock / sandbox / live modes.
-
-**React · Node · Express · Prisma · PostgreSQL**
-
-`Fintech` · `SaaS` · `M-Pesa`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 WhatsApp AI Agency
-A WhatsApp-native AI agent that generates posters and handles orders end-to-end — built on the **Claude API**, Twilio, M-Pesa & Puppeteer.
-
-**Node · Claude API · Twilio · Puppeteer**
-
-`AI` · `WhatsApp` · `Automation`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ Civic Accountability Platform
-Privacy-first anonymous reporting — hashed-IP rate limiting, metadata stripping & a moderation pipeline. Mobile-wrapped with Capacitor.
-
-**React · Prisma · Capacitor**
-
-`Privacy` · `Civic Tech`
-
-</td>
-<td width="50%" valign="top">
-
-### 📜 KEMSWA Certificates
-Automated certificate generation & verification — QR codes, embedded fonts, email delivery. Live in production on cPanel.
-
-**Node · Canvas · SVG · SMTP**
-
-`Automation` · `Production`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ============ STATS ============ -->
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=leonkoome4-rgb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=38BDF8&text_color=38BDF8" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leonkoome4-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=38BDF8&langs_count=8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=leonkoome4-rgb&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=A855F7&fire=EC4899&currStreakLabel=38BDF8" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=leonkoome4-rgb&bg_color=0D1117&color=38BDF8&line=A855F7&point=EC4899&area=true&hide_border=true" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=leonkoome4-rgb&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" />
-
-</div>
-
-<br/>
-
-<!-- ============ SNAKE (needs the Action - see chat) ============ -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/leonkoome4-rgb/leonkoome4-rgb/main/github-contribution-grid-snake-dark.svg" alt="snake" />
-</div>
-
-<br/>
-
-<!-- ============ CONNECT ============ -->
-## 🤝 Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=22&fontColor=fff&animation=fadeIn" />
+<sub>Currently debugging something. Probably an STK callback.</sub>
