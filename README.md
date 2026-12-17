@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:0EA5E9&height=220&section=header&text=Leon%20Koome&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Software%20Engineer%20%C2%B7%20Nairobi&descAlignY=58&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:0EA5E9&height=220&section=header&text=Leon%20Koome&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20and%20Software%20Engineer%20%C2%B7%20Nairobi&descAlignY=58&descSize=20" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2600&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=I+build+AI+that+speaks+Kiswahili+and+Sheng;RAG+%C2%B7+agents+%C2%B7+voice+AI+%C2%B7+Docker;Full-stack+with+M-Pesa+baked+in;If+the+backtest+says+no%2C+the+answer+is+no" alt="Typing intro" />
